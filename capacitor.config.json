@@ -1,0 +1,6 @@
+{
+  "appId": "com.regmix.images",
+  "appName": "REGMIX IMAGES",
+  "webDir": ".",
+  "bundledWebRuntime": false
+}
