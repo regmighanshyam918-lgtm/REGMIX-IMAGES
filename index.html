@@ -1,12 +1,74 @@
-REGMIX IMAGES
-Owner Upload
-FREE WALLPAPERS
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090b12" />
+  <meta name="description" content="REGMIX Images - HD and 4K wallpapers for your phone." />
+  <title>REGMIX IMAGES</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="REGMIX Images home">
+      <span class="brand-mark">R</span>
+      <span>REGMIX <small>IMAGES</small></span>
+    </a>
+    <button id="adminBtn" class="admin-btn" type="button">Owner</button>
+  </header>
 
-Make your screen
-beautiful.
-HD • 4K • Nature • Cars • Anime • Devotional
+  <main id="home" class="container">
+    <section class="hero">
+      <p class="eyebrow">YOUR SCREEN. YOUR STYLE.</p>
+      <h1>Find your next<br /><span>wallpaper.</span></h1>
+      <p class="hero-subtitle">Explore beautiful HD and 4K wallpapers.</p>
+      <div class="search-wrap">
+        <span aria-hidden="true">⌕</span>
+        <input id="searchInput" type="search" placeholder="Search wallpapers..." autocomplete="off" />
+      </div>
+    </section>
 
-Search wallpapers...
-AllNatureCarsAnimeGodOther
-Loading wallpapers...
-© REGMIX IMAGES · Free wallpapers
+    <section class="categories-section" aria-label="Wallpaper categories">
+      <div class="section-heading">
+        <h2>Explore</h2>
+      </div>
+      <div id="categoryFilters" class="category-list">
+        <button class="category-chip active" type="button" data-category="All">All</button>
+        <button class="category-chip" type="button" data-category="Nature">Nature</button>
+        <button class="category-chip" type="button" data-category="Cars">Cars</button>
+        <button class="category-chip" type="button" data-category="Anime">Anime</button>
+        <button class="category-chip" type="button" data-category=" भगवान">Others</button>
+      </div>
+    </section>
+
+    <section class="wallpapers-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">MADE FOR YOUR PHONE</p>
+          <h2>Wallpapers</h2>
+        </div>
+        <span id="wallpaperCount" class="count-label"></span>
+      </div>
+      <div id="wallpaperGrid" class="wallpaper-grid" aria-live="polite">
+        <p class="loading-message">Loading wallpapers...</p>
+      </div>
+      <p id="emptyState" class="empty-state" hidden>No wallpapers found. Please try another search.</p>
+    </section>
+  </main>
+
+  <footer class="footer"><span>REGMIX IMAGES</span><span>Wallpapers for everyone</span></footer>
+
+  <!-- Owner upload panel. Uploading requires GitHub repository access. -->
+  <dialog id="ownerDialog" class="owner-dialog">
+    <form method="dialog" class="dialog-head">
+      <div><p class="eyebrow">PRIVATE OWNER AREA</p><h2>Manage wallpapers</h2></div>
+      <button class="close-btn" aria-label="Close" type="submit">×</button>
+    </form>
+    <p class="owner-note">Add new images by uploading them to the REGMIX-IMAGES GitHub repository and updating wallpapers.json. Visitors can view and download published images.</p>
+    <a class="github-link" href="https://github.com/regmighanshyam918-lgtm/REGMIX-IMAGES" target="_blank" rel="noopener">Open REGMIX GitHub repository ↗</a>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
